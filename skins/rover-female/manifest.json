@@ -1,0 +1,1099 @@
+{
+  "name": "PulsePet · 漂泊者（女漂）",
+  "frameWidth": 300,
+  "frameHeight": 300,
+  "columns": 8,
+  "rows": 2,
+  "offsetX": 0,
+  "offsetY": 0,
+  "keyboard": {
+    "width": 300,
+    "height": 300,
+    "activeColor": "#a259ff",
+    "labels": false,
+    "keys": {
+      "LCtrl": {
+        "x": 134.1,
+        "y": 224.9,
+        "width": 12.1,
+        "height": 5.0
+      },
+      "Ctrl": {
+        "x": 134.1,
+        "y": 224.9,
+        "width": 12.1,
+        "height": 5.0
+      },
+      "Menu": {
+        "x": 147.2,
+        "y": 224.9,
+        "width": 12.1,
+        "height": 5.0
+      },
+      "Fn": {
+        "x": 160.2,
+        "y": 224.9,
+        "width": 12.1,
+        "height": 5.0
+      },
+      "LAlt": {
+        "x": 173.3,
+        "y": 224.9,
+        "width": 12.1,
+        "height": 5.0
+      },
+      "Alt": {
+        "x": 173.3,
+        "y": 224.9,
+        "width": 12.1,
+        "height": 5.0
+      },
+      "Space": {
+        "x": 186.4,
+        "y": 224.9,
+        "width": 64.4,
+        "height": 5.0
+      },
+      "RAlt": {
+        "x": 251.8,
+        "y": 224.9,
+        "width": 12.1,
+        "height": 5.0
+      },
+      "Alt2": {
+        "x": 251.8,
+        "y": 224.9,
+        "width": 12.1,
+        "height": 5.0
+      },
+      "Win": {
+        "x": 264.9,
+        "y": 224.9,
+        "width": 12.1,
+        "height": 5.0
+      },
+      "RCtrl": {
+        "x": 278.0,
+        "y": 224.9,
+        "width": 12.1,
+        "height": 5.0
+      },
+      "Ctrl2": {
+        "x": 278.0,
+        "y": 224.9,
+        "width": 12.1,
+        "height": 5.0
+      },
+      "RShift": {
+        "x": 134.1,
+        "y": 230.9,
+        "width": 27.8,
+        "height": 5.0
+      },
+      "/": {
+        "x": 162.9,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Slash": {
+        "x": 162.9,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      ".": {
+        "x": 173.3,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Period": {
+        "x": 173.3,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      ",": {
+        "x": 183.8,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Comma": {
+        "x": 183.8,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "M": {
+        "x": 194.3,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "N": {
+        "x": 204.7,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "B": {
+        "x": 215.2,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "V": {
+        "x": 225.7,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "C": {
+        "x": 236.1,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "X": {
+        "x": 246.6,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Z": {
+        "x": 257.1,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Shift": {
+        "x": 267.5,
+        "y": 230.9,
+        "width": 22.6,
+        "height": 5.0
+      },
+      "LShift": {
+        "x": 267.5,
+        "y": 230.9,
+        "width": 22.6,
+        "height": 5.0
+      },
+      "Enter": {
+        "x": 134.1,
+        "y": 237.0,
+        "width": 22.6,
+        "height": 5.0
+      },
+      "'": {
+        "x": 157.6,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Quote": {
+        "x": 157.6,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      ";": {
+        "x": 168.1,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Semicolon": {
+        "x": 168.1,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "L": {
+        "x": 178.6,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "K": {
+        "x": 189.0,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "J": {
+        "x": 199.5,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "H": {
+        "x": 210.0,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "G": {
+        "x": 220.4,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "F": {
+        "x": 230.9,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "D": {
+        "x": 241.4,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "S": {
+        "x": 251.8,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "A": {
+        "x": 262.3,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Caps": {
+        "x": 272.8,
+        "y": 237.0,
+        "width": 17.3,
+        "height": 5.0
+      },
+      "CapsLock": {
+        "x": 272.8,
+        "y": 237.0,
+        "width": 17.3,
+        "height": 5.0
+      },
+      "\\": {
+        "x": 134.1,
+        "y": 243.0,
+        "width": 14.7,
+        "height": 5.0
+      },
+      "Backslash": {
+        "x": 134.1,
+        "y": 243.0,
+        "width": 14.7,
+        "height": 5.0
+      },
+      "]": {
+        "x": 149.8,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "BracketR": {
+        "x": 149.8,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "[": {
+        "x": 160.2,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "BracketL": {
+        "x": 160.2,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "P": {
+        "x": 170.7,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "O": {
+        "x": 181.2,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "I": {
+        "x": 191.7,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "U": {
+        "x": 202.1,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Y": {
+        "x": 212.6,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "T": {
+        "x": 223.1,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "R": {
+        "x": 233.5,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "E": {
+        "x": 244.0,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "W": {
+        "x": 254.5,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Q": {
+        "x": 264.9,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Tab": {
+        "x": 275.4,
+        "y": 243.0,
+        "width": 14.7,
+        "height": 5.0
+      },
+      "Backspace": {
+        "x": 134.1,
+        "y": 249.0,
+        "width": 19.9,
+        "height": 5.0
+      },
+      "=": {
+        "x": 155.0,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Equal": {
+        "x": 155.0,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "-": {
+        "x": 165.5,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Minus": {
+        "x": 165.5,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "0": {
+        "x": 175.9,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "9": {
+        "x": 186.4,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "8": {
+        "x": 196.9,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "7": {
+        "x": 207.4,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "6": {
+        "x": 217.8,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "5": {
+        "x": 228.3,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "4": {
+        "x": 238.8,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "3": {
+        "x": 249.2,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "2": {
+        "x": 259.7,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "1": {
+        "x": 270.2,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "`": {
+        "x": 280.6,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Grave": {
+        "x": 280.6,
+        "y": 249.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Escape": {
+        "x": 134.1,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "Esc": {
+        "x": 134.1,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "F12": {
+        "x": 146.2,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "F11": {
+        "x": 158.2,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "F10": {
+        "x": 170.3,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "F9": {
+        "x": 182.4,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "F8": {
+        "x": 194.5,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "F7": {
+        "x": 206.5,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "F6": {
+        "x": 218.6,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "F5": {
+        "x": 230.7,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "F4": {
+        "x": 242.8,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "F3": {
+        "x": 254.9,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "F2": {
+        "x": 266.9,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "F1": {
+        "x": 279.0,
+        "y": 255.1,
+        "width": 11.1,
+        "height": 5.0
+      },
+      "Right": {
+        "x": 98.9,
+        "y": 224.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Down": {
+        "x": 109.4,
+        "y": 224.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Left": {
+        "x": 119.8,
+        "y": 224.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Up": {
+        "x": 109.4,
+        "y": 230.9,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "PgDn": {
+        "x": 98.9,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "End": {
+        "x": 109.4,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Delete": {
+        "x": 119.8,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Del": {
+        "x": 119.8,
+        "y": 237.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "PgUp": {
+        "x": 98.9,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Home": {
+        "x": 109.4,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Insert": {
+        "x": 119.8,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Ins": {
+        "x": 119.8,
+        "y": 243.0,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "Pause": {
+        "x": 98.9,
+        "y": 255.1,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "ScrollLock": {
+        "x": 109.4,
+        "y": 255.1,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "ScrLk": {
+        "x": 109.4,
+        "y": 255.1,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "PrintScreen": {
+        "x": 119.8,
+        "y": 255.1,
+        "width": 9.5,
+        "height": 5.0
+      },
+      "PrtSc": {
+        "x": 119.8,
+        "y": 255.1,
+        "width": 9.5,
+        "height": 5.0
+      }
+    }
+  },
+  "mouse": {
+    "width": 300,
+    "height": 300,
+    "activeColor": "#c46bff",
+    "labels": true,
+    "keys": {
+      "MouseLeft": {
+        "x": 73.8,
+        "y": 247.2,
+        "width": 18.8,
+        "height": 21.6,
+        "label": "左键"
+      },
+      "MouseRight": {
+        "x": 51.8,
+        "y": 247.2,
+        "width": 18.8,
+        "height": 21.6,
+        "label": "右键"
+      }
+    }
+  },
+  "gamepad": {
+    "file": "controller-front.png",
+    "always": false,
+    "width": 240,
+    "height": 142,
+    "activeColor": "#d45bff",
+    "labels": false,
+    "keys": {
+      "Y": {
+        "x": 147.0,
+        "y": 31.0,
+        "width": 14.0,
+        "height": 14.0
+      },
+      "B": {
+        "x": 159.0,
+        "y": 43.0,
+        "width": 14.0,
+        "height": 14.0
+      },
+      "X": {
+        "x": 135.0,
+        "y": 43.0,
+        "width": 14.0,
+        "height": 14.0
+      },
+      "A": {
+        "x": 147.0,
+        "y": 55.0,
+        "width": 14.0,
+        "height": 14.0
+      },
+      "LB": {
+        "x": 52.0,
+        "y": 8.0,
+        "width": 52.0,
+        "height": 15.0
+      },
+      "RB": {
+        "x": 136.0,
+        "y": 8.0,
+        "width": 52.0,
+        "height": 15.0
+      },
+      "LT": {
+        "x": 54.0,
+        "y": 0.0,
+        "width": 48.0,
+        "height": 11.0
+      },
+      "RT": {
+        "x": 138.0,
+        "y": 0.0,
+        "width": 48.0,
+        "height": 11.0
+      },
+      "View": {
+        "x": 111.5,
+        "y": 40.0,
+        "width": 9.0,
+        "height": 9.0
+      },
+      "Menu": {
+        "x": 126.5,
+        "y": 40.0,
+        "width": 9.0,
+        "height": 9.0
+      },
+      "LeftStick": {
+        "x": 69.0,
+        "y": 27.0,
+        "width": 30.0,
+        "height": 30.0
+      },
+      "RightStick": {
+        "x": 137.0,
+        "y": 65.0,
+        "width": 30.0,
+        "height": 30.0
+      },
+      "DPadUp": {
+        "x": 89.0,
+        "y": 62.0,
+        "width": 20.0,
+        "height": 16.0
+      },
+      "DPadDown": {
+        "x": 89.0,
+        "y": 78.0,
+        "width": 20.0,
+        "height": 16.0
+      },
+      "DPadLeft": {
+        "x": 83.0,
+        "y": 72.0,
+        "width": 16.0,
+        "height": 12.0
+      },
+      "DPadRight": {
+        "x": 99.0,
+        "y": 72.0,
+        "width": 16.0,
+        "height": 12.0
+      }
+    }
+  },
+  "animations": {
+    "default": {
+      "file": "rest-calm.png",
+      "frames": 16,
+      "durationSec": 3.2
+    },
+    "calm": {
+      "file": "rest-calm.png",
+      "frames": 16,
+      "durationSec": 3.2
+    },
+    "restCalm": {
+      "file": "rest-calm.png",
+      "frames": 16,
+      "durationSec": 3.2
+    },
+    "idle": {
+      "file": "rest-idle.png",
+      "frames": 16,
+      "durationSec": 4.4
+    },
+    "restIdle": {
+      "file": "rest-idle.png",
+      "frames": 16,
+      "durationSec": 4.4
+    },
+    "keyboardCalm": {
+      "file": "keyboard-calm.png",
+      "frames": 8,
+      "durationSec": 2.4
+    },
+    "keyboardEnter": {
+      "file": "keyboard-enter.png",
+      "frames": 5,
+      "durationSec": 0.8,
+      "loop": "once"
+    },
+    "keyboardLeave": {
+      "file": "keyboard-leave.png",
+      "frames": 5,
+      "durationSec": 0.8,
+      "loop": "once"
+    },
+    "keyboardSpecial": {
+      "file": "keyboard-special.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": "once"
+    },
+    "gamepad": {
+      "file": "gamepad.png",
+      "frames": 4,
+      "durationSec": 2.4
+    },
+    "gamepadLeft": {
+      "file": "gamepad-left.png",
+      "frames": 1,
+      "columns": 1,
+      "durationSec": 0.6
+    },
+    "gamepadRight": {
+      "file": "gamepad-right.png",
+      "frames": 1,
+      "columns": 1,
+      "durationSec": 0.6
+    },
+    "gamepadUp": {
+      "file": "gamepad-up.png",
+      "frames": 1,
+      "columns": 1,
+      "durationSec": 0.6
+    },
+    "gamepadDown": {
+      "file": "gamepad-down.png",
+      "frames": 1,
+      "columns": 1,
+      "durationSec": 0.6
+    },
+    "gamepadEnter": {
+      "file": "gamepad-enter.png",
+      "frames": 5,
+      "durationSec": 0.8,
+      "loop": "once"
+    },
+    "gamepadLeave": {
+      "file": "gamepad-leave.png",
+      "frames": 5,
+      "durationSec": 0.8,
+      "loop": "once"
+    },
+    "gamepadSpecial": {
+      "file": "gamepad-special.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": "once"
+    },
+    "restSpecial": {
+      "file": "rest-special.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": "once"
+    },
+    "special": {
+      "file": "rest-special.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": "once"
+    },
+    "return": {
+      "file": "return.png",
+      "frames": 4,
+      "durationSec": 0.72,
+      "loop": "once"
+    },
+    "mouseLeft": {
+      "file": "mouse-left.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "mouseRight": {
+      "file": "mouse-right.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "mouseBoth": {
+      "file": "mouse-both.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "pressLeft": {
+      "file": "mouse-left.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "pressRight": {
+      "file": "mouse-right.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "transformIn": {
+      "file": "transform-in.png",
+      "frames": 8,
+      "durationSec": 1.2,
+      "loop": "once"
+    },
+    "transformOut": {
+      "file": "transform-out.png",
+      "frames": 8,
+      "durationSec": 1.2,
+      "loop": "once"
+    },
+    "armorDefault": {
+      "file": "armor-rest-calm.png",
+      "frames": 16,
+      "durationSec": 3.2
+    },
+    "armorCalm": {
+      "file": "armor-rest-calm.png",
+      "frames": 16,
+      "durationSec": 3.2
+    },
+    "armorRestCalm": {
+      "file": "armor-rest-calm.png",
+      "frames": 16,
+      "durationSec": 3.2
+    },
+    "armorIdle": {
+      "file": "armor-rest-idle.png",
+      "frames": 16,
+      "durationSec": 4.4
+    },
+    "armorRestIdle": {
+      "file": "armor-rest-idle.png",
+      "frames": 16,
+      "durationSec": 4.4
+    },
+    "armorKeyboardCalm": {
+      "file": "armor-keyboard-calm.png",
+      "frames": 8,
+      "durationSec": 2.4
+    },
+    "armorKeyboardEnter": {
+      "file": "armor-keyboard-enter.png",
+      "frames": 5,
+      "durationSec": 0.8,
+      "loop": "once"
+    },
+    "armorKeyboardLeave": {
+      "file": "armor-keyboard-leave.png",
+      "frames": 5,
+      "durationSec": 0.8,
+      "loop": "once"
+    },
+    "armorKeyboardSpecial": {
+      "file": "armor-keyboard-special.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": "once"
+    },
+    "armorGamepad": {
+      "file": "armor-gamepad.png",
+      "frames": 4,
+      "durationSec": 2.4
+    },
+    "armorGamepadLeft": {
+      "file": "armor-gamepad-left.png",
+      "frames": 1,
+      "columns": 1,
+      "durationSec": 0.6
+    },
+    "armorGamepadRight": {
+      "file": "armor-gamepad-right.png",
+      "frames": 1,
+      "columns": 1,
+      "durationSec": 0.6
+    },
+    "armorGamepadUp": {
+      "file": "armor-gamepad-up.png",
+      "frames": 1,
+      "columns": 1,
+      "durationSec": 0.6
+    },
+    "armorGamepadDown": {
+      "file": "armor-gamepad-down.png",
+      "frames": 1,
+      "columns": 1,
+      "durationSec": 0.6
+    },
+    "armorGamepadEnter": {
+      "file": "armor-gamepad-enter.png",
+      "frames": 5,
+      "durationSec": 0.8,
+      "loop": "once"
+    },
+    "armorGamepadLeave": {
+      "file": "armor-gamepad-leave.png",
+      "frames": 5,
+      "durationSec": 0.8,
+      "loop": "once"
+    },
+    "armorGamepadSpecial": {
+      "file": "armor-gamepad-special.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": "once"
+    },
+    "armorRestSpecial": {
+      "file": "armor-rest-special.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": "once"
+    },
+    "armorSpecial": {
+      "file": "armor-rest-special.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": "once"
+    },
+    "armorReturn": {
+      "file": "armor-return.png",
+      "frames": 4,
+      "durationSec": 0.72,
+      "loop": "once"
+    },
+    "armorMouseLeft": {
+      "file": "armor-mouse-left.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "armorMouseRight": {
+      "file": "armor-mouse-right.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "armorMouseBoth": {
+      "file": "armor-mouse-both.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "armorPressLeft": {
+      "file": "armor-mouse-left.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "armorPressRight": {
+      "file": "armor-mouse-right.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    }
+  }
+}

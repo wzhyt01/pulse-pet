@@ -1,0 +1,854 @@
+{
+  "name": "魈 · 夜叉",
+  "frameWidth": 300,
+  "frameHeight": 300,
+  "columns": 8,
+  "rows": 2,
+  "offsetX": 0,
+  "offsetY": 0,
+  "keyboard": {
+    "width": 300,
+    "height": 300,
+    "activeColor": "#ffd166",
+    "labels": true,
+    "keys": {
+      "1": {
+        "x": 88.0,
+        "y": 203,
+        "width": 8,
+        "height": 3
+      },
+      "2": {
+        "x": 99.5,
+        "y": 203,
+        "width": 8,
+        "height": 3
+      },
+      "3": {
+        "x": 111.0,
+        "y": 203,
+        "width": 8,
+        "height": 3
+      },
+      "4": {
+        "x": 122.5,
+        "y": 203,
+        "width": 8,
+        "height": 3
+      },
+      "5": {
+        "x": 134.0,
+        "y": 203,
+        "width": 8,
+        "height": 3
+      },
+      "6": {
+        "x": 145.5,
+        "y": 203,
+        "width": 8,
+        "height": 3
+      },
+      "7": {
+        "x": 157.0,
+        "y": 203,
+        "width": 8,
+        "height": 3
+      },
+      "8": {
+        "x": 168.5,
+        "y": 203,
+        "width": 8,
+        "height": 3
+      },
+      "9": {
+        "x": 180.0,
+        "y": 203,
+        "width": 8,
+        "height": 3
+      },
+      "0": {
+        "x": 191.5,
+        "y": 203,
+        "width": 8,
+        "height": 3
+      },
+      "Q": {
+        "x": 89.0,
+        "y": 207,
+        "width": 8,
+        "height": 3
+      },
+      "W": {
+        "x": 100.5,
+        "y": 207,
+        "width": 8,
+        "height": 3
+      },
+      "E": {
+        "x": 112.0,
+        "y": 207,
+        "width": 8,
+        "height": 3
+      },
+      "R": {
+        "x": 123.5,
+        "y": 207,
+        "width": 8,
+        "height": 3
+      },
+      "T": {
+        "x": 135.0,
+        "y": 207,
+        "width": 8,
+        "height": 3
+      },
+      "Y": {
+        "x": 146.5,
+        "y": 207,
+        "width": 8,
+        "height": 3
+      },
+      "U": {
+        "x": 158.0,
+        "y": 207,
+        "width": 8,
+        "height": 3
+      },
+      "I": {
+        "x": 169.5,
+        "y": 207,
+        "width": 8,
+        "height": 3
+      },
+      "O": {
+        "x": 181.0,
+        "y": 207,
+        "width": 8,
+        "height": 3
+      },
+      "P": {
+        "x": 192.5,
+        "y": 207,
+        "width": 8,
+        "height": 3
+      },
+      "Space": {
+        "x": 104,
+        "y": 209,
+        "width": 44,
+        "height": 3
+      },
+      "Shift": {
+        "x": 88,
+        "y": 209,
+        "width": 13,
+        "height": 3
+      }
+    }
+  },
+  "mouse": {
+    "width": 300,
+    "height": 300,
+    "activeColor": "#7ee0a1",
+    "labels": true,
+    "keys": {
+      "MouseLeft": {
+        "x": 74,
+        "y": 211,
+        "width": 12,
+        "height": 16,
+        "label": "左键"
+      },
+      "MouseRight": {
+        "x": 87,
+        "y": 211,
+        "width": 17,
+        "height": 16,
+        "label": "右键"
+      }
+    }
+  },
+  "gamepad": {
+    "file": "controller-front.png",
+    "always": false,
+    "width": 240,
+    "height": 142,
+    "activeColor": "#ffd166",
+    "labels": true,
+    "keys": {
+      "Y": {
+        "x": 148,
+        "y": 32,
+        "width": 12,
+        "height": 12
+      },
+      "A": {
+        "x": 148,
+        "y": 56,
+        "width": 12,
+        "height": 12
+      },
+      "X": {
+        "x": 136,
+        "y": 44,
+        "width": 12,
+        "height": 12
+      },
+      "B": {
+        "x": 160,
+        "y": 44,
+        "width": 12,
+        "height": 12
+      },
+      "LB": {
+        "x": 54,
+        "y": 10,
+        "width": 40,
+        "height": 13,
+        "label": "LB"
+      },
+      "RB": {
+        "x": 146,
+        "y": 10,
+        "width": 40,
+        "height": 13,
+        "label": "RB"
+      },
+      "LT": {
+        "x": 60,
+        "y": 0,
+        "width": 30,
+        "height": 9,
+        "label": "LT"
+      },
+      "RT": {
+        "x": 150,
+        "y": 0,
+        "width": 30,
+        "height": 9,
+        "label": "RT"
+      },
+      "View": {
+        "x": 111,
+        "y": 39,
+        "width": 10,
+        "height": 10,
+        "label": "View"
+      },
+      "Menu": {
+        "x": 126,
+        "y": 39,
+        "width": 10,
+        "height": 10,
+        "label": "Menu"
+      },
+      "LeftStick": {
+        "x": 72,
+        "y": 30,
+        "width": 24,
+        "height": 24,
+        "label": "L"
+      },
+      "RightStick": {
+        "x": 140,
+        "y": 68,
+        "width": 24,
+        "height": 24,
+        "label": "R"
+      },
+      "DPadUp": {
+        "x": 92,
+        "y": 65,
+        "width": 12,
+        "height": 10,
+        "label": "↑"
+      },
+      "DPadDown": {
+        "x": 92,
+        "y": 81,
+        "width": 12,
+        "height": 10,
+        "label": "↓"
+      },
+      "DPadLeft": {
+        "x": 85,
+        "y": 72,
+        "width": 10,
+        "height": 12,
+        "label": "←"
+      },
+      "DPadRight": {
+        "x": 101,
+        "y": 72,
+        "width": 10,
+        "height": 12,
+        "label": "→"
+      }
+    }
+  },
+  "animations": {
+    "calm": {
+      "file": "calm.png",
+      "frames": 32,
+      "durationSec": 4.8,
+      "holds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        420,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "restCalm": {
+      "file": "calm.png",
+      "frames": 32,
+      "durationSec": 4.8,
+      "holds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        420,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "happy": {
+      "file": "happy.png",
+      "frames": 24,
+      "durationSec": 3.4,
+      "holds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        300,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "restHappy": {
+      "file": "happy.png",
+      "frames": 24,
+      "durationSec": 3.4,
+      "holds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        300,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "excited": {
+      "file": "excited.png",
+      "frames": 24,
+      "durationSec": 3.4,
+      "holds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        220,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "restExcited": {
+      "file": "excited.png",
+      "frames": 24,
+      "durationSec": 3.4,
+      "holds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        220,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "strain": {
+      "file": "strain.png",
+      "frames": 24,
+      "durationSec": 3.2,
+      "holds": [
+        240,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "restStrain": {
+      "file": "strain.png",
+      "frames": 24,
+      "durationSec": 3.2,
+      "holds": [
+        240,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "panic": {
+      "file": "panic.png",
+      "frames": 24,
+      "durationSec": 3.0,
+      "holds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        170,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "restPanic": {
+      "file": "panic.png",
+      "frames": 24,
+      "durationSec": 3.0,
+      "holds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        170,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "default": {
+      "file": "calm.png",
+      "frames": 32,
+      "durationSec": 4.8,
+      "holds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        420,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "heartbeat": {
+      "file": "panic.png",
+      "frames": 24,
+      "durationSec": 3.0,
+      "minLoopSec": 3.0
+    },
+    "restHeartbeat": {
+      "file": "panic.png",
+      "frames": 24,
+      "durationSec": 3.0,
+      "minLoopSec": 3.0
+    },
+    "clutch": {
+      "file": "strain.png",
+      "frames": 24,
+      "durationSec": 2.3,
+      "loop": "once"
+    },
+    "restClutch": {
+      "file": "strain.png",
+      "frames": 24,
+      "durationSec": 2.3,
+      "loop": "once"
+    },
+    "faint": {
+      "file": "faint.png",
+      "frames": 12,
+      "durationSec": 2.6
+    },
+    "restFaint": {
+      "file": "faint.png",
+      "frames": 12,
+      "durationSec": 2.6
+    },
+    "idle": {
+      "file": "idle.png",
+      "frames": 24,
+      "durationSec": 4.4,
+      "holds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        600,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "restIdle": {
+      "file": "idle.png",
+      "frames": 24,
+      "durationSec": 4.4,
+      "holds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        600,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "keyboardCalm": {
+      "file": "keyboard-calm.png",
+      "frames": 16,
+      "durationSec": 2.4
+    },
+    "keyboardHappy": {
+      "file": "keyboard-calm.png",
+      "frames": 16,
+      "durationSec": 2.4
+    },
+    "keyboardExcited": {
+      "file": "keyboard-strain.png",
+      "frames": 16,
+      "durationSec": 2.2
+    },
+    "keyboardStrain": {
+      "file": "keyboard-strain.png",
+      "frames": 16,
+      "durationSec": 2.2
+    },
+    "keyboardPanic": {
+      "file": "keyboard-panic.png",
+      "frames": 16,
+      "durationSec": 2.0
+    },
+    "keyboardHeartbeat": {
+      "file": "keyboard-panic.png",
+      "frames": 16,
+      "durationSec": 2.0,
+      "minLoopSec": 2.0
+    },
+    "gamepad": {
+      "file": "gamepad.png",
+      "frames": 4,
+      "durationSec": 2.8
+    },
+    "gamepadLeft": {
+      "file": "gamepad-left.png",
+      "frames": 1,
+      "durationSec": 0.6,
+      "columns": 1
+    },
+    "gamepadRight": {
+      "file": "gamepad-right.png",
+      "frames": 1,
+      "durationSec": 0.6,
+      "columns": 1
+    },
+    "gamepadUp": {
+      "file": "gamepad-up.png",
+      "frames": 1,
+      "durationSec": 0.6,
+      "columns": 1
+    },
+    "gamepadDown": {
+      "file": "gamepad-down.png",
+      "frames": 1,
+      "durationSec": 0.6,
+      "columns": 1
+    },
+    "special": {
+      "file": "special.png",
+      "frames": 15,
+      "durationSec": 1.49,
+      "loop": "once"
+    },
+    "return": {
+      "file": "return.png",
+      "frames": 4,
+      "durationSec": 0.72,
+      "loop": "once"
+    },
+    "mouseLeft": {
+      "file": "mouse.png",
+      "frames": 4,
+      "durationSec": 0.44,
+      "loop": "once"
+    },
+    "mouseRight": {
+      "file": "mouse.png",
+      "frames": 4,
+      "durationSec": 0.44,
+      "loop": "once"
+    },
+    "mouseBoth": {
+      "file": "mouse.png",
+      "frames": 4,
+      "durationSec": 0.44,
+      "loop": "once"
+    },
+    "pressLeft": {
+      "file": "mouse.png",
+      "frames": 4,
+      "durationSec": 0.44,
+      "loop": "once"
+    },
+    "pressRight": {
+      "file": "mouse.png",
+      "frames": 4,
+      "durationSec": 0.44,
+      "loop": "once"
+    }
+  }
+}

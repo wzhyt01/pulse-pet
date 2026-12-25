@@ -1,0 +1,552 @@
+{
+  "name": "钟离 · 岩王帝君",
+  "frameWidth": 300,
+  "frameHeight": 300,
+  "columns": 8,
+  "rows": 2,
+  "offsetX": 0,
+  "offsetY": 0,
+  "keyboard": {
+    "width": 300,
+    "height": 300,
+    "activeColor": "#ffd166",
+    "labels": true,
+    "keys": {
+      "1": {
+        "x": 70.0,
+        "y": 244,
+        "width": 9,
+        "height": 4
+      },
+      "2": {
+        "x": 82.4,
+        "y": 244,
+        "width": 9,
+        "height": 4
+      },
+      "3": {
+        "x": 94.8,
+        "y": 244,
+        "width": 9,
+        "height": 4
+      },
+      "4": {
+        "x": 107.2,
+        "y": 244,
+        "width": 9,
+        "height": 4
+      },
+      "5": {
+        "x": 119.6,
+        "y": 244,
+        "width": 9,
+        "height": 4
+      },
+      "6": {
+        "x": 132.0,
+        "y": 244,
+        "width": 9,
+        "height": 4
+      },
+      "7": {
+        "x": 144.4,
+        "y": 244,
+        "width": 9,
+        "height": 4
+      },
+      "8": {
+        "x": 156.8,
+        "y": 244,
+        "width": 9,
+        "height": 4
+      },
+      "9": {
+        "x": 169.2,
+        "y": 244,
+        "width": 9,
+        "height": 4
+      },
+      "0": {
+        "x": 181.6,
+        "y": 244,
+        "width": 9,
+        "height": 4
+      },
+      "Q": {
+        "x": 71.0,
+        "y": 248,
+        "width": 9,
+        "height": 4
+      },
+      "W": {
+        "x": 83.4,
+        "y": 248,
+        "width": 9,
+        "height": 4
+      },
+      "E": {
+        "x": 95.8,
+        "y": 248,
+        "width": 9,
+        "height": 4
+      },
+      "R": {
+        "x": 108.2,
+        "y": 248,
+        "width": 9,
+        "height": 4
+      },
+      "T": {
+        "x": 120.6,
+        "y": 248,
+        "width": 9,
+        "height": 4
+      },
+      "Y": {
+        "x": 133.0,
+        "y": 248,
+        "width": 9,
+        "height": 4
+      },
+      "U": {
+        "x": 145.4,
+        "y": 248,
+        "width": 9,
+        "height": 4
+      },
+      "I": {
+        "x": 157.8,
+        "y": 248,
+        "width": 9,
+        "height": 4
+      },
+      "O": {
+        "x": 170.2,
+        "y": 248,
+        "width": 9,
+        "height": 4
+      },
+      "P": {
+        "x": 182.6,
+        "y": 248,
+        "width": 9,
+        "height": 4
+      },
+      "A": {
+        "x": 72.0,
+        "y": 252,
+        "width": 9,
+        "height": 4
+      },
+      "S": {
+        "x": 84.4,
+        "y": 252,
+        "width": 9,
+        "height": 4
+      },
+      "D": {
+        "x": 96.8,
+        "y": 252,
+        "width": 9,
+        "height": 4
+      },
+      "F": {
+        "x": 109.2,
+        "y": 252,
+        "width": 9,
+        "height": 4
+      },
+      "G": {
+        "x": 121.6,
+        "y": 252,
+        "width": 9,
+        "height": 4
+      },
+      "H": {
+        "x": 134.0,
+        "y": 252,
+        "width": 9,
+        "height": 4
+      },
+      "J": {
+        "x": 146.4,
+        "y": 252,
+        "width": 9,
+        "height": 4
+      },
+      "K": {
+        "x": 158.8,
+        "y": 252,
+        "width": 9,
+        "height": 4
+      },
+      "L": {
+        "x": 171.2,
+        "y": 252,
+        "width": 9,
+        "height": 4
+      },
+      "Space": {
+        "x": 96,
+        "y": 252,
+        "width": 46,
+        "height": 4
+      },
+      "Shift": {
+        "x": 70,
+        "y": 252,
+        "width": 20,
+        "height": 4
+      },
+      "Enter": {
+        "x": 168,
+        "y": 252,
+        "width": 26,
+        "height": 4
+      }
+    }
+  },
+  "mouse": {
+    "width": 300,
+    "height": 300,
+    "activeColor": "#7ee0a1",
+    "labels": true,
+    "keys": {
+      "MouseLeft": {
+        "x": 70,
+        "y": 229,
+        "width": 15,
+        "height": 11,
+        "label": "左键"
+      },
+      "MouseRight": {
+        "x": 86,
+        "y": 229,
+        "width": 15,
+        "height": 11,
+        "label": "右键"
+      }
+    }
+  },
+  "gamepad": {
+    "file": "controller-front.png",
+    "always": false,
+    "width": 240,
+    "height": 142,
+    "activeColor": "#f0c86a",
+    "labels": true,
+    "keys": {
+      "Y": {
+        "x": 148,
+        "y": 32,
+        "width": 12,
+        "height": 12
+      },
+      "A": {
+        "x": 148,
+        "y": 56,
+        "width": 12,
+        "height": 12
+      },
+      "X": {
+        "x": 136,
+        "y": 44,
+        "width": 12,
+        "height": 12
+      },
+      "B": {
+        "x": 160,
+        "y": 44,
+        "width": 12,
+        "height": 12
+      },
+      "LB": {
+        "x": 54,
+        "y": 10,
+        "width": 40,
+        "height": 13,
+        "label": "LB"
+      },
+      "RB": {
+        "x": 146,
+        "y": 10,
+        "width": 40,
+        "height": 13,
+        "label": "RB"
+      },
+      "LT": {
+        "x": 60,
+        "y": 0,
+        "width": 30,
+        "height": 9,
+        "label": "LT"
+      },
+      "RT": {
+        "x": 150,
+        "y": 0,
+        "width": 30,
+        "height": 9,
+        "label": "RT"
+      },
+      "View": {
+        "x": 111,
+        "y": 39,
+        "width": 10,
+        "height": 10,
+        "label": "View"
+      },
+      "Menu": {
+        "x": 126,
+        "y": 39,
+        "width": 10,
+        "height": 10,
+        "label": "Menu"
+      },
+      "LeftStick": {
+        "x": 72,
+        "y": 30,
+        "width": 24,
+        "height": 24,
+        "label": "L"
+      },
+      "RightStick": {
+        "x": 140,
+        "y": 68,
+        "width": 24,
+        "height": 24,
+        "label": "R"
+      },
+      "DPadUp": {
+        "x": 92,
+        "y": 65,
+        "width": 12,
+        "height": 10,
+        "label": "↑"
+      },
+      "DPadDown": {
+        "x": 92,
+        "y": 81,
+        "width": 12,
+        "height": 10,
+        "label": "↓"
+      },
+      "DPadLeft": {
+        "x": 85,
+        "y": 72,
+        "width": 10,
+        "height": 12,
+        "label": "←"
+      },
+      "DPadRight": {
+        "x": 101,
+        "y": 72,
+        "width": 10,
+        "height": 12,
+        "label": "→"
+      }
+    }
+  },
+  "animations": {
+    "calm": {
+      "file": "rest-calm.png",
+      "frames": 16,
+      "durationSec": 3.2
+    },
+    "restCalm": {
+      "file": "rest-calm.png",
+      "frames": 16,
+      "durationSec": 3.2
+    },
+    "happy": {
+      "file": "rest-happy.png",
+      "frames": 16,
+      "durationSec": 3.0
+    },
+    "restHappy": {
+      "file": "rest-happy.png",
+      "frames": 16,
+      "durationSec": 3.0
+    },
+    "excited": {
+      "file": "rest-excited.png",
+      "frames": 16,
+      "durationSec": 3.0
+    },
+    "restExcited": {
+      "file": "rest-excited.png",
+      "frames": 16,
+      "durationSec": 3.0
+    },
+    "strain": {
+      "file": "rest-strain.png",
+      "frames": 16,
+      "durationSec": 2.8
+    },
+    "restStrain": {
+      "file": "rest-strain.png",
+      "frames": 16,
+      "durationSec": 2.8
+    },
+    "panic": {
+      "file": "rest-panic.png",
+      "frames": 16,
+      "durationSec": 2.6
+    },
+    "restPanic": {
+      "file": "rest-panic.png",
+      "frames": 16,
+      "durationSec": 2.6
+    },
+    "default": {
+      "file": "rest-calm.png",
+      "frames": 16,
+      "durationSec": 3.2
+    },
+    "heartbeat": {
+      "file": "rest-panic.png",
+      "frames": 16,
+      "durationSec": 2.6,
+      "minLoopSec": 2.6
+    },
+    "restHeartbeat": {
+      "file": "rest-panic.png",
+      "frames": 16,
+      "durationSec": 2.6,
+      "minLoopSec": 2.6
+    },
+    "clutch": {
+      "file": "rest-clutch.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": "once"
+    },
+    "restClutch": {
+      "file": "rest-clutch.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": "once"
+    },
+    "faint": {
+      "file": "rest-faint.png",
+      "frames": 12,
+      "durationSec": 2.8
+    },
+    "restFaint": {
+      "file": "rest-faint.png",
+      "frames": 12,
+      "durationSec": 2.8
+    },
+    "idle": {
+      "file": "rest-idle.png",
+      "frames": 16,
+      "durationSec": 4.4
+    },
+    "restIdle": {
+      "file": "rest-idle.png",
+      "frames": 16,
+      "durationSec": 4.4
+    },
+    "keyboardCalm": {
+      "file": "keyboard-calm.png",
+      "frames": 16,
+      "durationSec": 2.4
+    },
+    "keyboardHappy": {
+      "file": "keyboard-calm.png",
+      "frames": 16,
+      "durationSec": 2.4
+    },
+    "keyboardExcited": {
+      "file": "keyboard-strain.png",
+      "frames": 16,
+      "durationSec": 2.3
+    },
+    "keyboardStrain": {
+      "file": "keyboard-strain.png",
+      "frames": 16,
+      "durationSec": 2.3
+    },
+    "keyboardPanic": {
+      "file": "keyboard-panic.png",
+      "frames": 16,
+      "durationSec": 2.2
+    },
+    "keyboardHeartbeat": {
+      "file": "keyboard-panic.png",
+      "frames": 16,
+      "durationSec": 2.2,
+      "minLoopSec": 2.2
+    },
+    "gamepad": {
+      "file": "gamepad.png",
+      "frames": 4,
+      "durationSec": 2.4
+    },
+    "gamepadLeft": {
+      "file": "gamepad-left.png",
+      "frames": 1,
+      "durationSec": 0.6,
+      "columns": 1
+    },
+    "gamepadRight": {
+      "file": "gamepad-right.png",
+      "frames": 1,
+      "durationSec": 0.6,
+      "columns": 1
+    },
+    "gamepadUp": {
+      "file": "gamepad-up.png",
+      "frames": 1,
+      "durationSec": 0.6,
+      "columns": 1
+    },
+    "gamepadDown": {
+      "file": "gamepad-down.png",
+      "frames": 1,
+      "durationSec": 0.6,
+      "columns": 1
+    },
+    "special": {
+      "file": "special.png",
+      "frames": 16,
+      "durationSec": 1.47,
+      "loop": "once"
+    },
+    "return": {
+      "file": "return.png",
+      "frames": 4,
+      "durationSec": 0.72,
+      "loop": "once"
+    },
+    "mouseLeft": {
+      "file": "mouse.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "mouseRight": {
+      "file": "mouse.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "mouseBoth": {
+      "file": "mouse.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "pressLeft": {
+      "file": "mouse.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    },
+    "pressRight": {
+      "file": "mouse.png",
+      "frames": 4,
+      "durationSec": 0.45,
+      "loop": "once"
+    }
+  }
+}
