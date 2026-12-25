@@ -1,0 +1,74 @@
+{
+  "name": "pulse-pet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PC 游戏心率桌宠：小米手环式游戏模式 + 会随心率变情绪的桌面小猫",
+  "author": "PulsePet",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "concurrently -k -n VITE,ELECTRON -c cyan,magenta \"vite\" \"wait-on tcp:5173 && cross-env VITE_DEV_SERVER_URL=http://localhost:5173 electron .\"",
+    "build": "vite build",
+    "start": "npm run build && electron .",
+    "shot": "npm run build && electron scripts/shot.js",
+    "pack": "npm run build && electron-builder --win"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "concurrently": "^10.1.0",
+    "cross-env": "^10.1.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "wait-on": "^9.5.1"
+  },
+  "dependencies": {
+    "get-windows": "^10.0.0",
+    "uiohook-napi": "^1.5.5",
+    "ws": "^8.23.4"
+  },
+  "build": {
+    "appId": "com.pulsepet.desktop",
+    "productName": "PulsePet",
+    "copyright": "Copyright © 2026 PulsePet",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "npmRebuild": false,
+    "buildDependenciesFromSource": false,
+    "electronDist": "node_modules/electron/dist",
+    "asarUnpack": [
+      "**/node_modules/uiohook-napi/**",
+      "**/node_modules/get-windows/**"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "PulsePet"
+    }
+  }
+}

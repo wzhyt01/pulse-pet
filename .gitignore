@@ -1,0 +1,20 @@
+# 依赖
+node_modules/
+
+# 构建与打包产物（安装包请挂到 GitHub Releases，不要进仓库）
+dist/
+release/
+.icon-ico/
+
+# 工具与编辑器产生的临时内容
+.screenshots/
+.trae-html-share-packages/
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
+
+# 本地环境变量与凭据（HypeRate 的 ID / Token 只在设置里填，不要写进仓库）
+.env
+.env.*
