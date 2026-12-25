@@ -98,8 +98,18 @@ curl "http://<电脑IP>:8765/hr?bpm=120"
 ### 10. 皮肤系统
 
 - 内置「经典小猫」，无需配置即可用。
-- 外部皮肤放在 `%APPDATA%\pulse-pet\skins\<id>\`，用雪碧图 + `manifest.json` 描述动画、键位灯位、鼠标与手柄反馈。
+- 外部皮肤放在 `%APPDATA%\pulse-pet\skins\<皮肤id>\`，用雪碧图 + `manifest.json` 描述动画、键位灯位、鼠标与手柄反馈。
 - 完整规范（87 键布局、镜像约定、特殊动作、变身、验收清单）见 [docs/皮肤开发.md](docs/皮肤开发.md)。
+
+**安装外部皮肤：**
+
+皮肤包解压后整个文件夹放到 `%APPDATA%\pulse-pet\skins\<皮肤id>\`（里面要有 `manifest.json`），重启后在控制面板的皮肤下拉里选择。
+
+**预置皮肤：**
+
+仓库的 `skins/` 目录下附带了 5 套制作好的皮肤。它们**不会**随软件自动下载或打包进安装包，需要的请自行从仓库下载后放入上述目录。
+
+> 说明：预置皮肤由 AI 辅助制作，可能仍存在些许动作/显示上的小 BUG，还请见谅。
 
 ### 11. 游戏时低占用
 
@@ -116,7 +126,7 @@ curl "http://<电脑IP>:8765/hr?bpm=120"
 环境要求：**Windows 10/11**、**Node.js 20+**。
 
 ```bash
-git clone https://github.com/<你的用户名>/pulse-pet.git
+git clone https://github.com/wzhyt01/pulse-pet.git
 cd pulse-pet
 npm install
 npm run dev     # 开发模式：Vite + Electron 热更新
@@ -226,6 +236,7 @@ src/hud/         心率胶囊窗口
 src/report/      对局报告窗口
 src/shared/      类型、区间、皮肤动画解析等共享逻辑
 docs/            皮肤开发文档
+skins/           5 套预置皮肤素材（需手动下载放入皮肤目录，不随软件自动下载）
 scripts/         截图等辅助脚本
 ```
 
@@ -234,6 +245,7 @@ scripts/         截图等辅助脚本
 - 本项目未附带开源许可证，默认保留所有权利；如需他人复用请自行补充 `LICENSE`。
 - 安装包未做代码签名，首次运行 Windows 可能提示 SmartScreen，选择「更多信息 → 仍要运行」即可。
 - 心率数据仅用于本地展示与分析，不构成任何医疗建议。
+- 预置的 5 套皮肤由 AI 制作，可能存在少量显示或动作 BUG，欢迎自行修改完善。
 
 ---
 
@@ -333,6 +345,16 @@ Opening `http://<PC-IP>:8765` in a browser shows a relay page with the current c
 - External skins live in `%APPDATA%\pulse-pet\skins\<id>\` as sprite sheets plus `manifest.json` describing animations, key-light maps and mouse/gamepad feedback.
 - The full spec (87-key layout, mirroring convention, special actions, transform, acceptance list) is in [docs/皮肤开发.md](docs/皮肤开发.md) (Chinese).
 
+**Installing custom skins:**
+
+Unzip the skin pack and place the entire folder into `%APPDATA%\pulse-pet\skins\<skin-id>\` (it must contain `manifest.json`). Restart the app and select it from the skin dropdown in the control panel.
+
+**Prebuilt skins:**
+
+The `skins/` directory in this repository contains 5 ready-made skins. They are **not** downloaded automatically or bundled with the software; download them manually from the repository and place them into the folder above if needed.
+
+> Note: The prebuilt skins were created with AI assistance and may still contain minor animation/display bugs. Apologies for any inconvenience.
+
 ### 11. Low overhead while gaming
 
 - Polls the foreground window and, on detecting a fullscreen game, reduces refresh and animation cost while keeping BPM visible.
@@ -348,7 +370,7 @@ Opening `http://<PC-IP>:8765` in a browser shows a relay page with the current c
 Requirements: **Windows 10/11** and **Node.js 20+**.
 
 ```bash
-git clone https://github.com/<your-name>/pulse-pet.git
+git clone https://github.com/wzhyt01/pulse-pet.git
 cd pulse-pet
 npm install
 npm run dev     # dev mode: Vite + Electron with HMR
@@ -453,6 +475,7 @@ src/hud/         Heart-rate HUD window
 src/report/      Session report window
 src/shared/      Types, zones, skin animation resolution
 docs/            Skin authoring docs
+skins/           5 prebuilt skins (manual download required; not bundled with the app)
 scripts/         Helper scripts (screenshots)
 ```
 
@@ -461,3 +484,4 @@ scripts/         Helper scripts (screenshots)
 - No open-source license is bundled, so all rights are reserved by default; add a `LICENSE` if you want others to reuse it.
 - The installer is not code-signed, so Windows SmartScreen may warn on first run — choose "More info → Run anyway".
 - Heart-rate data is for local display and analysis only and is not medical advice.
+- The 5 prebuilt skins under `skins/` were AI-generated and may contain minor visual or animation bugs; feel free to tweak them.
